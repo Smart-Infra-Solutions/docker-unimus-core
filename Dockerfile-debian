@@ -5,7 +5,7 @@ FROM debian:stable-slim@sha256:a64d9dbf633e2a2503afac76be521dc25d9b5765150b30d31
 ENV DOWNLOAD_URL=https://download.unimus.net/unimus-core/-%20Latest/Unimus-Core.jar
 
 # Optional: Set expected SHA256 checksum for JAR verification
-ARG JAR_SHA256="409963d0c68e6838a8acd770f2bae2ec280da73ea66a05cf011f456d91489fee"
+ARG JAR_SHA256="0955088e80f54a45871857dc14128063332af06b43eca34edd2ae2d7d58f077b"
 
 # Download and verify Unimus Core JAR
 RUN apt-get update && \
